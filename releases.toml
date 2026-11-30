@@ -12,6 +12,7 @@
 
 [core.stable]
 "7.1.5.0" = "89b8daf9c19d5828b540a430738c8cf1ef18d5c8"
+"7.1.6.0" = "dae4e7ec6368c76bb53790f7cd65cfe342ec178a"
 
 [pypi.simplex-chat]
 "7.1.0b6" = "489b07ff4f9b517a5aa21815c49cac38777b893e"
