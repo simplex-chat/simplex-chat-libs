@@ -22,6 +22,7 @@
 "7.1.0b6.post1" = "0d33f689e64afb6be2ff9a23d87adf8f9c4c27ee"
 "7.1.0b6.post2" = "fc3f3abd0e855e5bfb0c71281a6839d9687c09e9"
 "7.1.3" = "b7b05a261860395c234528ecb09d31b99d38ec8d"
+"7.2.1" = "fb62f4796df37d76d5a7a8911af9e6940cef20ea"
 
 [npm.simplex-chat]
 "7.1.0-beta.6.3" = "f5b13f608f3d56f59d772d3c3e1f264fbe2be280"
@@ -31,6 +32,7 @@
 "7.1.3" = "b7b05a261860395c234528ecb09d31b99d38ec8d"
 "7.1.4" = "e283e5f3d4e50929029d573dd7ff2b6388f2ffa0"
 "7.2.0" = "84699e3e0b28d91c3d41d004c20b24f9eb9ce174"
+"7.2.1" = "fb62f4796df37d76d5a7a8911af9e6940cef20ea"
 
 [npm."@simplex-chat/types"]
 "7.1.0-beta.6.1" = "674f9ea3fceca35a8bd4ba23d51b5353445497d4"
